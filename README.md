@@ -1,4 +1,8 @@
-## Hi there 👋
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=Georgia&size=22&pause=1200&color=C66D91&center=true&vCenter=true&width=600&height=35&lines=Aspiring+Software+and+AI+Developer+%E2%9C%A7" />
+</p>
+
 
 <!--
 **shreyanshiprasad21/shreyanshiprasad21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
