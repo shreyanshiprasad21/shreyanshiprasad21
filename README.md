@@ -33,6 +33,11 @@
   <img src="https://img.shields.io/badge/Vercel-E5E5E5?style=for-the-badge&logo=vercel&logoColor=49313B"/>
 </p>
 
+<h2 align="center">📊 My GitHub Contributions</h2>
+
+<p align="center">
+  <img src="./profile-3d-contrib/profile-green-animate.svg" width="100%" />
+</p>
 <!--
 **shreyanshiprasad21/shreyanshiprasad21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
