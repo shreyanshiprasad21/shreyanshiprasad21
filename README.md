@@ -1,7 +1,7 @@
 <p align="center">
   <img src="./headerf.gif" width="100%" />
 </p>
-## About Me
+<h2>About Me</h2>
 
 - 🎓 Pursuing B.Tech in Electronics and Computer Science.
 - 🤖 Exploring Artificial Intelligence, Machine Learning, and Full-Stack Development.
