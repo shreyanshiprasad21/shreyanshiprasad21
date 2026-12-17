@@ -16,29 +16,17 @@
   <img src="https://img.shields.io/badge/C-D9B5C5?style=for-the-badge&logo=c&logoColor=49313B"/>
   <img src="https://img.shields.io/badge/Java-E8C5B7?style=for-the-badge&logo=openjdk&logoColor=49313B"/>
   <img src="https://img.shields.io/badge/JavaScript-F3D9A8?style=for-the-badge&logo=javascript&logoColor=49313B"/>
-</p>
-
-<p>
   <img src="https://img.shields.io/badge/NumPy-D7C6E8?style=for-the-badge&logo=numpy&logoColor=49313B"/>
   <img src="https://img.shields.io/badge/Pandas-E8C5D5?style=for-the-badge&logo=pandas&logoColor=49313B"/>
   <img src="https://img.shields.io/badge/Scikit--Learn-D9C5B7?style=for-the-badge&logo=scikitlearn&logoColor=49313B"/>
   <img src="https://img.shields.io/badge/Matplotlib-E8D8B7?style=for-the-badge&logo=plotly&logoColor=49313B"/>
-</p>
-
-<p>
   <img src="https://img.shields.io/badge/HTML5-E8B7A8?style=for-the-badge&logo=html5&logoColor=49313B"/>
   <img src="https://img.shields.io/badge/CSS3-D7C6E8?style=for-the-badge&logo=css3&logoColor=49313B"/>
   <img src="https://img.shields.io/badge/React-D7E5E8?style=for-the-badge&logo=react&logoColor=49313B"/>
   <img src="https://img.shields.io/badge/FastAPI-C5DED4?style=for-the-badge&logo=fastapi&logoColor=49313B"/>
-</p>
-
-<p>
   <img src="https://img.shields.io/badge/MySQL-D7C6E8?style=for-the-badge&logo=mysql&logoColor=49313B"/>
   <img src="https://img.shields.io/badge/PostgreSQL-D7DDED?style=for-the-badge&logo=postgresql&logoColor=49313B"/>
   <img src="https://img.shields.io/badge/Supabase-C5DED4?style=for-the-badge&logo=supabase&logoColor=49313B"/>
-</p>
-
-<p>
   <img src="https://img.shields.io/badge/Git-E8B7A8?style=for-the-badge&logo=git&logoColor=49313B"/>
   <img src="https://img.shields.io/badge/GitHub-D9C5D5?style=for-the-badge&logo=github&logoColor=49313B"/>
   <img src="https://img.shields.io/badge/VS%20Code-D7DDED?style=for-the-badge&logo=visualstudiocode&logoColor=49313B"/>
